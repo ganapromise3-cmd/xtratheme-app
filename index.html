@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XTRA Furniture Store Demo</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+            *{
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+    }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            color: #333;
+            height: 100vh;
+        }
+        header {
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: black;
+  color: white;
+  height: 85px;
+}
+
+.logo {
+background-color: white;
+color: black;
+ padding: 10px;
+ font-weight: 600;
+ font-size: 50px;
+}
+
+.nav-links {
+  list-style: none;
+  height: 100%;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.nav-links li{
+  height: 100%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.nav-links li:hover{
+    color: orange;
+    cursor: pointer;
+    border-top: 5px solid;
+    border-color: #ffa000;
+}
+.icons span {
+  margin-left: 20px;
+  font-size: 20px;
+  cursor: pointer;
+}
+  .nav-links li:hover .chair{
+    display: flex;
+  }
+   
+  .chair{
+    display: none;
+    gap: 30px;
+  }
+  .chair p{
+    background-color: gray;
+    font-size: 30px;
+    color: black;
+    position: relative;
+  }
+  .chair p:hover{
+    background-color: orange;
+    cursor: pointer;
+  }
+
+        .hero {
+            background-image: url(Ant.jpg);
+            padding: 80px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 50px;
+            background-size: cover;
+            margin: 0 auto;
+            color: white;
+        }
+  .hero1 {
+            background-color: black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 500px;
+            background-size: cover;
+            color: white;
+        }
+        .hero-content {
+            flex: 1;
+            max-width: 500px;
+        }
+
+        .hero-content1 {
+           position: relative;
+           top: 30px;
+           height: 400px;
+           margin-left: -150px;
+        }
+        .hero-content h1 {
+            font-size: 48px;
+            color: white;
+        }
+
+        .hero-content p {
+            font-size: 16px;
+                color: white;
+            margin-bottom: 20px;
+        }
+
+        .hero-content .price {
+            font-size: 30px;
+            font-weight: bold;
+                color: white;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .hero-content .btn-buy {
+            background-color: #000;
+            color: #fff;
+            padding: 12px 30px;
+            text-transform: uppercase;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        .hero-content .btn-buy:hover {
+            background-color: #ffb700;
+        }
+
+        .hero-image {
+            max-width: 400px;
+            text-align: center;
+        }
+             .hero-image1 {
+          
+            text-align: center;
+        }
+  .hero-image:hover{
+    scale: 110%;
+  }
+        .hero-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 50%; 
+               background-color: black;
+        }
+        .about-section {
+            padding: 80px 20px;
+            margin: 0 auto;
+            display:flex;
+            gap: 300px;
+            align-items: stretch;
+        }
+
+        .about-card {
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .about-card.design {
+            background-color: #000;
+            color: #fff;
+            position: relative;
+            bottom: 150px;
+            height: 400px;
+            width: 500px;
+            left: 150px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .about-card.design:hover{
+            scale: 110%;
+        }
+        .about-card.info {
+            background-color: #f0f0f0;
+            position: relative;
+            bottom: 150px;
+            display: flex;
+            flex-direction: row;
+            gap: 10px;
+            height: 400px;
+            width: 800px;
+        }
+
+        .about-card h2 {
+            font-size: 26px;
+            margin-top: 0;
+        }
+
+        .about-card .years {
+            font-size: 20px;
+            padding: 50px;
+            font-weight: bold;
+            color: #ffb700;
+            margin: 10px 0;
+            background-color: black;
+            height: 200px;
+        }
+         .learn-more {
+            color: #ffb700;
+            font-size: 15px;
+            text-align: center;
+            font-weight: bold;
+           position: relative;
+           margin-top: 100px;
+           right: 100px;
+            gap: 50px;
+            display: block;
+            background-color: black;
+            width: 200px;
+            height: 40px;
+            position: relative;
+            top: 100px;
+        }
+        .about-card .learn-more:hover{
+            cursor: pointer;
+            background-color: orange;
+            color: black;
+        }
+        .category-icons {
+            padding: 60px 1px;
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+        }
+
+        .icon-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 50px;
+            align-items: center;
+            justify-content: center;
+            width: 200px;
+            height: 200px;
+            background-color: whitesmoke;
+        }
+        .icon-item:hover{
+            background-color: orange;
+            cursor: pointer;
+        }
+        .icon-item .icon {
+            width: 100px;
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 30px; 
+        }
+
+        .icon-item p {
+            margin: 0;
+            font-size: 14px;
+        }
+        .products-section {
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .section-header {
+            text-transform: uppercase;
+            font-size: 24px;
+            margin-bottom: 40px;
+        }
+        .product-tabs{
+            position: relative;
+            bottom: 10px;
+        }
+        .product-tabs button {
+            background-color: whitesmoke;
+            border: none;
+            padding: 10px 20px;
+            margin: 0 5px 30px;
+            cursor: pointer;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        .product-tabs button.active {
+            background-color: orange;
+            color: #fff;
+          border: none;
+        }
+        .product-card2 {
+            border: 1px solid #eee;
+            padding: 15px;
+            text-align: left;
+        }
+
+        .product-card img {
+            width: 100PX;
+            height: auto;
+            margin-bottom: 15px;
+        }
+
+        .product-card .name {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .product-card .price {
+            color: #ffb700;
+            font-weight: bold;
+        }
+        .footer {
+            background-color: #000;
+            color: #fff;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .newsletter {
+            max-width: 600px;
+            margin: 0 auto 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #333;
+        }
+
+        .newsletter h3 {
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+
+        .newsletter input[type="email"] {
+            padding: 10px;
+            width: 70%;
+            border: none;
+        }
+
+        .newsletter button {
+            padding: 10px 20px;
+            background-color: #ffb700;
+            color: #000;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .footer-info {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-around;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        .contact-item {
+            flex: 1;
+        }
+
+        .contact-item p {
+            margin: 5px 0;
+            font-size: 14px;
+        }
+        .product-flex1{
+            width: 5000px;
+            gap: 50px;
+        }
+        .product-flex2{
+            width: 5000px;
+            gap: 50px;
+        }
+        .placeholder-img1 {
+            background-color: #ccc;
+            display: block;
+            text-align: center;
+            background-image: url(gray\ sofa.webp);
+            background-size: cover;
+            font-size: 12px;
+            height: 300px;
+            width: 300px;
+        }
+        .placeholder-img2 {
+            background-color: #ccc;
+            display: block;
+            text-align: center;
+            background-image: url(CORNER\ LOUNGE.jpg);
+            background-size: cover;
+            font-size: 12px;
+              height: 300px;
+            width: 300px;
+        }
+        .placeholder-img3 {
+            background-color: #ccc;
+            display: block;
+            text-align: center;
+            background-image: url(DESK\ LAMP.jpg);
+            background-size: cover;
+            font-size: 12px;
+         height: 300px;
+            width: 300px;
+        }
+        .placeholder-img4 {
+            background-color: #ccc;
+            display: block;
+            text-align: center;
+            background-image: url(MODERN\ LOUNGE.jpg);
+            background-size: cover;
+            font-size: 12px;
+        height: 300px;
+            width: 300px;
+        }
+        .placeholder-img5{
+            background-color: #ccc;
+            display: block;
+            text-align: center;
+            background-image: url(LUNCH\ CHAIR.jpg);
+            background-size: cover;
+            font-size: 12px;
+       height: 300px;
+            width: 300px;
+        }
+        .placeholder-img6 {
+            background-color: #ccc;
+            display: block;
+            text-align: center;
+            background-image: url(WHITE\ CRIB.webp);
+            background-size: cover;
+            font-size: 12px;
+          height: 300px;
+            width: 300px;
+        }
+        .hero-image .placeholder-img {
+            height: 400px;
+        }
+        .product-card {
+      background-color: #fff;
+      border-radius: 8px;
+      max-width: 300px;
+      margin: auto;
+      padding: 20px;
+      text-align: center;
+      position: absolute;
+      display: none;
+}
+.mainpage{
+      background-image: url(chair.jpg);
+    height: 100vh;
+    width: 100vw;
+}
+.page2:hover .product-card{
+  display: block;
+}
+.page3:hover .product-card{
+  display: block;
+}
+.page4:hover .product-card{
+  display: block;
+}
+.page5:hover .product-card{
+  display: block;
+}
+.page6:hover .product-card{
+  display: block;
+}
+.page2{
+  width: 30px;
+  position:relative;
+  left: 80px;
+}
+.page3{
+  width: 30px;
+  position:relative;
+  left: 80px;
+}
+.page4{
+  width: 30px;
+  left: 900px;
+  bottom: 150px;
+  position: relative;
+}
+.page5{
+   width: 30px;
+  left: 1000px;
+  top: 100px;
+  position: relative;
+}
+.page4{
+  width: 30px;
+  left: 900px;
+  top: 100px;
+  position: relative;
+}
+.product-image {
+      width: 250px;
+      height: 200px;
+      background-color: #eee;
+      border-radius: 6px;
+      margin-bottom: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      color: gray;
+}
+.about{
+    display: flex;
+    background-color: #000;
+    height: 300px;
+    width: 100vw;
+}
+.sale-label {
+      background-color: #fdd835;
+      color: #000;
+      font-weight: bold;
+      padding: 5px 10px;
+      border-radius: 20px;
+       display: inline-block;
+      margin-bottom: 10px;
+}
+
+.product-title {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 10px;
+}
+
+.price {
+      font-size: 16px;
+      margin-bottom: 10px;
+}
+
+.price.original {
+      text-decoration: line-through;
+      color: grey;
+      margin-right: 8px;
+}
+
+.price.discounted {
+      color: #e53935;
+      font-weight: bold;
+}
+.img{
+    opacity: 0.5;
+}
+.img:hover{
+    opacity: 10;
+}
+   </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">XTRA<span style="color: orange;">.</span></div>
+      <ul class="nav-links">
+        <li>Home</li>
+        <li>About</li>
+        <li>Products</li>
+        <li>
+          Category
+
+          <div class="chair" style="position: absolute; top:50px; left: -500px; background-color: black; color: white; height: 100px;">
+            <p>🪑<br>chair</p>
+            <p>🛋<br> sofa</p>
+            <p>💺<br>office</p>
+            <p>🪑<br>stools</p>
+            <p>🪔<br>lamps</p>
+            <p>🕗<br>clocks</p>        
+          </div>
+        </li>
+        <li>Pages</li>
+        <li>Blog</li>
+        <li>Contact</li>
+      </ul>
+      <div class="icons">
+        <span>🔍</span>
+          <span>❤</span>
+        <span>👤</span>
+        <span>🛒</span>
+      </div>
+    </nav>
+  </header>
+
+    <section class="hero">
+        <div clas s="hero-content" style="flex: 1; max-width: 700px;">
+            <p style="font-size: 30px;">MODERN WHITE</p>
+            <h1 style="text-decoration: underline; font-size: 48px;">MINIMAL CHAIR</h1>
+            <span class="price" style="font-size: 16px;">$79.99</span>
+            <a   class="btn-buy" style=" background-color: #000;
+            color: #fff;
+            padding: 12px 30px;
+            text-transform: uppercase;
+            font-weight: bold;
+            display: inline-block;">Buy Now</a>
+        </div>
+        <div class="hero-image">
+            <div class="placeholder-img"><img src="chair-removebg-preview.png"></div>
+        </div>
+    </section>
+
+    <section class="about-section">
+        <div class="about-card design">
+            <h2>DESIGN IS A <br>JOURNEY OF DISCOVERY</h2>
+        </div>
+        <div class="about-card info">
+            <span class="years"><p style="text-align: center; font-size: 40px; color: white;">23</p>YEARS</span>
+            <p style="margin-left: 50px;">Furniture refers to movable objects intended to support various human activities such as seating (e.g., chairs, stools and sofas), eating (tables) and sleeping (e.g., beds). Furniture is also used to hold objects at a convenient height for work, or to store things.</p>
+            <button  class="learn-more">Learn More</button>
+        </div>
+    </section>
+
+    <section class="category-icons">
+        <div class="icon-item">
+            <div class="icon">🪑</div>
+            <p>Chair</p>
+        </div>
+        <div class="icon-item">
+            <div class="icon">🛋</div>
+            <p>Sofa</p>
+        </div>
+        <div class="icon-item">
+            <div class="icon">💺</div>
+            <p>Office</p>
+        </div>
+        <div class="icon-item">
+            <div class="icon">🪑</div>
+            <p>Stools</p>
+        </div>
+        <div class="icon-item">
+            <div class="icon">🪔</div>
+            <p>Lamps</p>
+        </div>
+        <div class="icon-item">
+            <div class="icon">Cl</div>
+            <p>Clock</p>
+        </div>
+    </section>
+ <div class="mainpage">
+                 <div class="Page2">
+                  <p class="add" style="background-color: orange;display: flex;width: 10px; height: 10px; padding: 20px;border-radius: 9000px; color: white;font-size: 20px;">+</p>  
+   <div class="product-card">
+    <div class="product-image"><img src="chair-removebg-preview.png"></div>
+    <div class="sale-label">Sale! 13 Off</div>
+    <div class="product-title">WHITE LAMP</div>
+    <div class="price">
+      <span class="original"><del>$149</del></span>
+      <span class="discounted">$129</span>
+    </div>
+    <div class="rating">★★★★☆</div>
+    <div class="discount">Customer Rating: 4/5 Stars</div>
+                <div class="page3">
+                  <p class="add" style="background-color: orange;display: flex;width: 10px; height: 10px; padding: 20px;border-radius: 9000px; color: white;font-size: 20px;">+</p>  
+  <div class="product-card">
+    <div class="product-image"><img src="chair-removebg-preview.png"></div>
+    <div class="sale-label">Sale! 13 Off</div>
+    <div class="product-title">WHITE LAMP</div>
+    <div class="price">
+      <span class="original"><del>$149</del></span>
+      <span class="discounted">$129</span>
+    </div>
+    <div class="rating">★★★☆☆</div>
+    <div class="discount">Customer Rating: 4/5 Stars</div>
+  </div>
+  </div>
+  </div>
+  </div>
+  <div class="page4">
+                  <p class="add" style="background-color: orange;display: flex;width: 10px; height: 10px; padding: 20px;border-radius: 9000px; color: white;font-size: 20px;">+</p>  
+  <div class="product-card">
+    <div class="product-image"><img src="chair-removebg-preview.png" alt=""></div>
+    <div class="sale-label">Sale! 13 Off</div>
+    <div class="product-title">WHITE LAMP</div>
+    <div class="price">
+      <span class="original"><del>$149</del></span>
+      <span class="discounted">$129</span>
+    </div>
+    <div class="rating">★★★★☆</div>
+    <div class="discount">Customer Rating: 4/5 Stars</div>
+  </div>
+  </div>
+  <div class="page5">
+                  <p class="add" style="background-color: orange;display: flex;width: 10px; height: 10px; padding: 20px;border-radius: 9000px; color: white;font-size: 20px;">+</p>  
+  <div class="product-card">
+    <div class="product-image"><img src="chair-removebg-preview.png" alt=""></div>
+    <div class="sale-label">Sale! 13 Off</div>
+    <div class="product-title">WHITE LAMP</div>
+    <div class="price">
+      <span class="original"><del>$149</del></span>
+      <span class="discounted">$129</span>
+    </div>
+    <div class="rating">★★★★☆</div>
+    <div class="discount">Customer Rating: 4/5 Stars</div>
+  </div>
+  </div>
+ <div class="page6">
+                  <p class="add" style="background-color: orange;display: flex;width: 10px; height: 10px; padding: 20px;border-radius: 9000px; color: white;font-size: 20px;">+</p>  
+  <div class="product-card">
+    <div class="product-image"><img src="chair-removebg-preview.png" alt=""></div>
+    <div class="sale-label">Sale! 13 Off</div>
+    <div class="product-title">WHITE LAMP</div>
+    <div class="price">
+      <span class="original"><del>$149</del></span>
+      <span class="discounted">$129</span>
+    </div>
+    <div class="rating">★★★★☆</div>
+    <div class="discount">Customer Rating: 4/5 Stars</div>
+  </div>
+  </div>
+  </div>
+  
+  </div>
+
+    <section class="products-section">
+        <h2 class="section-header">
+          <div class="about">
+<h1 style="padding: 100px; color: white;font-size: 20px; color: grey;"><span style="font-size: 50px; color: orange;">ABOUT US </span><br>OUR DESIGN STUDIO</h1>
+<h1 style="position: relative; font-size: 100px;height: 150px ;background-color:white; top: 110px; width: 5px;"></h1>
+<p style="position: relative; top:120px; font-size: 15px; color:white; width: 5000px;">Furniture refers to movable objects intended to support various human activities such <br> as seating, eating, and sleeping. Furniture is also used to hold objects at a convenient<br> height for work, or to store things.</p>
+     </div>
+        <div class="product-tabs">
+            <button class="active">New Arrivals</button>
+            <button>Best Selling</button>
+            <button>Special Offers</button>
+        </div>
+        <div class="product-flex1" style="display: flex;">
+            <div class="product-card2">
+                <div class="placeholder-img1"><img src=""></div>
+                <div class="name">GRAY SIMPLE SOFA</div>
+                <div class="price">$599</div>
+            </div>
+            <div class="product-card2">
+                <div class="placeholder-img2"></div>
+                <div class="name">CORNER LOUNGE</div>
+                <div class="price">$699</div>
+            </div>
+            <div class="product-card2">
+                <div class="placeholder-img3"></div>
+                <div class="name">DESK LAMP</div>
+                <div class="price">$129</div>
+            </div>
+            </div>
+            
+        <div class="product-flex2" style="display: flex;">
+            <div class="product-card2">
+                <div class="placeholder-img4"></div>
+                <div class="name">MODERN LOUNGE</div>
+                <div class="price">$2,350</div>
+            </div>
+            <div class="product-card2">
+                <div class="placeholder-img5"></div>
+                <div class="name">LUNCH CHAIR</div>
+                <div class="price">$249</div>
+            </div>
+            <div class="product-card2">
+                <div class="placeholder-img6"></div>
+                <div class="name">WHITE CRIB</div>
+                <div class="price">$199</div>
+            </div>
+        </div>
+        </h2>
+        </section>
+         <section class="hero1">
+        <div class="hero-content1">
+            <img src="chair-removebg-preview.png">
+        </div>
+        <div class="hero-image1">
+            <p > <span style="font-size: 20px;color: gray; position: relative; left: -160px;">GET 20% OFF</span><br><span style="font-size: 40px;"> NEW 2019 COLLECTION</span></p>
+        </div>
+        </section>
+                    <form style="position: relative; bottom: 140px; left: 870px;">
+                <input style="height: 40px;" type="" placeholder="GET DISCOUNTS NOW">
+                <button type="submit" style="height: 40px; width: 50px; color: #000; background-color: orange;">➡</button>
+            </form>
+        </div>
+
+
+
+    </section>
+ <div class="bottom">
+        <h2 style="color: #d97746; display: flex; align-items: center; justify-content: center; padding: 70px;">Brands</h2>
+        <h3 style="text-align: center; padding-bottom: 50px;">BROWSE OUR COLLECTION BY BRANDS</h3>
+        <div class="imglogo">
+            <img class="img" src="1.png" style="width: 250px;">
+             <img class="img" src="2.png" style="width: 250px;">
+                 <img class="img" src="3.png" style="width: 250px;">
+                  <img class="img" src="4.jpg" style="width: 250px;">
+                   <img class="img" src="5.png" style="width: 250px;">
+        </div>
+        </div>
+    <footer class="footer">
+        <div class="newsletter">
+            <h3>NEWSLETTER</h3>
+            <p>GET THE PROMOTIONAL DISCOUNTS INDOX</p>
+            <form>
+                <input type="email" placeholder="Your email..." required>
+                <button type="submit">✉</button>
+            </form>
+        </div>
+        <div style="font-size: 40px; font-weight: bold; color: #ffb700; margin: 30px 0;">XT RA</div>
+
+        <div class="footer-info">
+            <div class="contact-item">
+                <p class="phone" style=" color: orange; width: 30px; height: 30px; margin-left: 150px; border-radius: 20px;">📞</p>
+                <p> 1 (800) 123 456</p>
+            </div>
+            <div class="contact-item">
+                <p class="phone" style=" color: orange; width: 30px; height: 30px; margin-left: 150px; border-radius: 20px;">📍</p>
+                <p> 123 KING STREET, NEW YORK - USA</p>
+            </div>
+            <div class="contact-item">
+                <p  class="phone" style=" width: 30px; height: 30px; margin-left: 150px; border-radius: 20px;">✉</p>
+                <p>store@xtrfurniture.co</p>
+            </div>
+        </div>
+
+        <div style="margin-top: 20px; font-size: 12px; color: #555;">
+            & copy; 2025 XTRA Theme | Privacy Policy | Terms & Conditions
+        </div>
+    </footer>
+
+</body>
+</html>

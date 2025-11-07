@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>XTRA Furniture Store</title>
+  <style>
+    *{
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+header {
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: black;
+  color: white;
+  height: 85px;
+}
+
+.logo {
+            background-color: white;
+            color: black;
+            padding: 10px;
+            font-weight: 600;
+            font-size: 50px;
+}
+
+.nav-links {
+  list-style: none;
+  height: 100%;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.nav-links li{
+  height: 100%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.nav-links li:hover{
+    color: orange;
+    cursor: pointer;
+    border-top: 5px solid;
+    border-color: #ffa000;
+}
+.icons span {
+  margin-left: 20px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.product {
+  text-align: center;
+  
+}
+
+.product img {
+  width: 300px;
+  height: auto;
+  border-radius: 8px;
+}
+.op{
+    display: flex;
+   
+}
+main{
+    background-image: url(Ant.jpg);
+    background-size: cover;
+    height: 100vh;
+}
+.product-text{
+  padding: 150px;
+  color: white;
+}
+.con{
+  background-color: black;
+  width: 300px;
+  height: 300px;
+  justify-content: center;
+  align-items: center;
+  padding:20px;
+  font-size: 40px;
+}
+  .con2 h3{ 
+     background-color: black;
+  width: 200px;
+  height: 150px;
+  justify-content: center;
+  align-items: center;
+  padding:10px;
+  font-size: 40px;
+  color: orangered;
+  }
+  .con:hover{
+      scale: 110%;
+  }
+  .con2{
+    display: flex;
+    background-color: whitesmoke;
+    background-size: 10px 30px;
+    color: grey ;
+  }
+  .bigcon{
+    display: flex;
+    gap: 100px;
+    padding: 250px;
+  }
+
+  .nav-links li:hover .chair{
+    display: flex;
+  }
+   
+  .chair{
+    display: none;
+    gap: 30px;
+  }
+  .chair p{
+    background-color: gray;
+    font-size: 50px;
+    color: black;
+    position: relative;
+  }
+  .chair p:hover{
+    background-color: orange;
+    cursor: pointer;
+  }
+  .page2{
+width: 30px;
+position: relative;
+left: 400px;
+  }
+        .product-card {
+      background-color: #fff;
+      border-radius: 8px;
+      max-width: 300px;
+      margin: auto;
+      padding: 20px;
+      text-align: center;
+      position: absolute;
+      display: none;
+}
+.mainpage{
+      background-image: url(chair.jpg);
+    height: 100vh;
+    width: 100vw;
+    position: absolute;
+}
+.page2:hover .product-card{
+  display: block;
+}
+.page3:hover .product-card{
+  display: block;
+}
+.page4:hover .product-card{
+  display: block;
+}
+.page5:hover .product-card{
+  display: block;
+}
+.page6:hover .product-card{
+  display: block;
+}
+
+.page3{
+  width: 30px;
+  position:relative;
+  left: 80px;
+}
+.page4{
+  width: 30px;
+  left: 900px;
+  bottom: 150px;
+  position: relative;
+}
+.page5{
+   width: 30px;
+  left: 1000px;
+  top: 100px;
+  position: relative;
+}
+.page4{
+  width: 30px;
+  left: 900px;
+  top: 100px;
+  position: relative;
+}
+.product-image {
+      width: 100%;
+      height: 200px;
+      background-color: #eee;
+      border-radius: 6px;
+      margin-bottom: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      color: gray;
+}
+
+.sale-label {
+      background-color: #fdd835;
+      color: #000;
+      font-weight: bold;
+      padding: 5px 10px;
+      border-radius: 20px;
+       display: inline-block;
+      margin-bottom: 10px;
+}
+
+.product-title {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 10px;
+}
+
+.price {
+      font-size: 16px;
+      margin-bottom: 10px;
+}
+
+.price.original {
+      text-decoration: line-through;
+      color: grey;
+      margin-right: 8px;
+}
+
+.price.discounted {
+      color: #e53935;
+      font-weight: bold;
+}
+
+.rating {
+      color: #ffa000;
+      margin-bottom: 10px;
+}
+.discount {
+      font-size: 14px;
+      color: #388e3c;
+}
+.section31{
+  background-image: url(Ant.jpg);
+  height: 100vh;
+  width: 100vw;
+  position: relative;
+  top: 630px;
+  background-size: cover;
+}
+.section31{
+
+}
+.about{
+  display: flex;
+}
+.arrival{
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  align-items: center;
+}
+.container{
+display: flex;
+}
+.money{
+  display: flex;
+    position: absolute;
+  top: 200px;
+  background-image: url(chair-removebg-preview.png);
+  background-size: cover;
+  height: 350px;
+  width: 300px;
+}
+.chair-bar{
+    display: flex;
+    gap: 50px;
+}
+.chair-bar p{
+    background-color: whitesmoke;
+    font-size: 50px;
+        height: 150px;
+    width: 700px;
+    color: black;
+}
+.chair-bar p:hover{
+  background-color: orange;
+  cursor: pointer;
+}
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">XTRA<span style="color: orange;">.</span></div>
+      <ul class="nav-links">
+        <li>Home</li>
+        <li>About</li>
+        <li>Products</li>
+        <li>
+          Category
+
+          <div class="chair" style="position: absolute; bottom:-200px; left: -500px; background-color: black; color: white; height: 190px;">
+            <p>🪑<br>chair</p>
+            <p>🛋<br> sofa</p>
+            <p>💺<br>office</p>
+            <p>🪑<br>stools</p>
+            <p>🪔<br>lamps</p>
+            <p>🕗<br>clocks</p>        
+          </div>
+        </li>
+        <li>Pages</li>
+        <li>Blog</li>
+        <li>Contact</li>
+      </ul>
+      <div class="icons">
+        <span>🔍</span>
+          <span>❤</span>
+        <span>👤</span>
+        <span>🛒</span>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="product">
+      <div class="product-text">
+        <h2 style="font-size: 50px;">INSPIRING WORLD</h2>
+<h1 style="font-size: 65px;">WITH INOVATIVE SPACE DESIGN</h1>
+<div class="buy">
+       <button  style=" display: flex;
+  color: white;
+  border: none;
+  background-color: black;
+  width: px;
+  padding: 15px 20px;
+  font-size: 25px;
+  margin-left: 450px;">SHOP NOW</button>
+       </div>
+      <div class="bigcon">
+           <div class="con">
+               <p>DESIGN<br><span style="color: gray;"> A JOURNEY OF</span><br> DISCOVERY</p>
+            </div>
+            <div class="con2">
+               <h3>23 YEARS</h3>
+               <p style="font-size: 10px;">Furniture refer to movable<br> object intended to support <br>human activities such <br>as seating, eating, and<br> sleeping. Funiture is also<br> used to hold object at a<br> convinent height for work, or<br> string things<br>  <button>learn more</button></p>
+               </div>
+               </div>
+               <div class="chair-bar">
+               <p>🪑<br>chair</p>
+               <p>🛋<br> sofa</p>
+                  <p>💺<br>office</p>
+                  <p>🪑<br>stools</p>
+                  <p>🪔<br>lamps</p>
+                  <p>🕗<br>clocks</p>        
+                  </div>
+                 </div>
+                  </section>
+                 <div class="mainpage">
+                 <div class="page2">
+                  <p class="add" style="background-color: orange;display: flex;width: 10px; height: 10px; padding: 20px;border-radius: 9000px; color: white;font-size: 20px;">+</p>  
+  <div class="product-card">
+    <div class="product-image"><img src="chair-removebg-preview.png" alt=""></div>
+    <div class="sale-label">Sale! 13 Off</div>
+    <div class="product-title">WHITE LAMP</div>
+    <div class="price">
+      <span class="original">$149</span>
+      <span class="discounted">$129</span>
+    </div>
+    <div class="rating">★★★★☆</div>
+    <div class="discount">Customer Rating: 4/5 Stars</div>
+  </div>
+  </div>
+                <div class="page3">
+                  <p class="add" style="background-color: orange;display: flex;width: 10px; height: 10px; padding: 20px;border-radius: 9000px; color: white;font-size: 20px;">+</p>  
+  <div class="product-card">
+    <div class="product-image"><img src="chair-removebg-preview.png" alt=""></div>
+    <div class="sale-label">Sale! 13 Off</div>
+    <div class="product-title">WHITE LAMP</div>
+    <div class="price">
+      <span class="original">$149</span>
+      <span class="discounted">$129</span>
+    </div>
+    <div class="rating">★★★★☆</div>
+    <div class="discount">Customer Rating: 4/5 Stars</div>
+  </div>
+  </div>
+  <div class="page4">
+                  <p class="add" style="background-color: orange;display: flex;width: 10px; height: 10px; padding: 20px;border-radius: 9000px; color: white;font-size: 20px;">+</p>  
+  <div class="product-card">
+    <div class="product-image"><img src="chair-removebg-preview.png" alt=""></div>
+    <div class="sale-label">Sale! 13 Off</div>
+    <div class="product-title">WHITE LAMP</div>
+    <div class="price">
+      <span class="original">$149</span>
+      <span class="discounted">$129</span>
+    </div>
+    <div class="rating">★★★★☆</div>
+    <div class="discount">Customer Rating: 4/5 Stars</div>
+  </div>
+  </div>
+  <div class="page5">
+                  <p class="add" style="background-color: orange;display: flex;width: 10px; height: 10px; padding: 20px;border-radius: 9000px; color: white;font-size: 20px;">+</p>  
+  <div class="product-card">
+    <div class="product-image"><img src="chair-removebg-preview.png" alt=""></div>
+    <div class="sale-label">Sale! 13 Off</div>
+    <div class="product-title">WHITE LAMP</div>
+    <div class="price">
+      <span class="original">$149</span>
+      <span class="discounted">$129</span>
+    </div>
+    <div class="rating">★★★★☆</div>
+    <div class="discount">Customer Rating: 4/5 Stars</div>
+  </div>
+  </div>
+ <div class="page6">
+                  <p class="add" style="background-color: orange;display: flex;width: 10px; height: 10px; padding: 20px;border-radius: 9000px; color: white;font-size: 20px;">+</p>  
+  <div class="product-card">
+    <div class="product-image"><img src="chair-removebg-preview.png" alt=""></div>
+    <div class="sale-label">Sale! 13 Off</div>
+    <div class="product-title">WHITE LAMP</div>
+    <div class="price">
+      <span class="original">$149</span>
+      <span class="discounted">$129</span>
+    </div>
+    <div class="rating">★★★★☆</div>
+    <div class="discount">Customer Rating: 4/5 Stars</div>
+  </div>
+  </div>
+  </div>
+     <div class="section31">
+      <div class="about">
+<h1 style="padding: 150px; color: white;font-size: 30px; color: grey;"><span style="font-size: 50px; color: orange;">ABOUT US </span><br>OUR DESIGN STUDIO</h1>
+<p style="padding: 150px; font-size: 20px; color: white;">Furniture refers to movable objects intended to support<br> various human activities such as seating, eating, and <br>sleeping. Furniture is also used to hold objects at a <br>convenient height for work, or to store things.
+</p>
+ </div>
+ <div class="arrival">
+<button  style="position: relative;top: 130px;color: black;
+  border: none;
+  background-color:orange;
+  width: px;
+  height: 50px;
+  font-size: 25px">  NEW ARRIVALS</button>
+<button   style="position: relative;top: 130px; color:black;
+  border: none;
+  background-color:white;
+  width: px;
+  height: 50px;
+  font-size: 25px ">  BEST SELLING</button>
+<button   style="position: relative;top: 130px;
+color:black;
+  border: none;
+  background-color:white;
+  width: px;
+  height: 50px;
+  font-size: 25px;
+  ">  SPECIAL OFFERS</button>
+</div>
+
+<div class="container">
+  <div class="money">
+    <p style="height: 40px; width: 40px; color:white; background-color: #ffa000; margin: 20px;">sales</p>
+    <h3 style="margin-left: 100px; color: white;"><del>$699</del></h3>
+    <h3 style="color: wheat;">$599</h3>
+     <p style="height: 40px; width: 40px; color:white; background-color: #ffa000; margin: 20px;">★★★★☆</p>
+     </div>
+  <div class="money">
+    <p style="height: 40px; width: 40px; color:white; background-color: #ffa000; margin: 20px;">sales</p>
+    <h3 style="margin-left: 100px; color: white;"><del>$699</del></h3>
+    <h3 style="color: wheat;">$599</h3>
+     <p style="height: 40px; width: 40px; color:white; background-color: #ffa000; margin: 20px;">★★★★☆</p>
+<div class="sofa text" style="width: auto; right: 200px; top:300px; position: relative;">GRAY SIMPLE SOFA</div>
+    </main>
+</body>
+</html>

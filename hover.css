@@ -1,0 +1,41 @@
+p{
+    font-size:70px;
+    color:lightgoldenrodyellow
+}
+.card{
+    position: relative;
+    width:400px;
+    height:400px;
+    perspective: 1000px;
+    margin: auto;
+    text-align: center;
+}
+.flip{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    width:130%;
+    height:150%;
+    backface-visibility: hidden;
+    transition:0.5s;
+}
+.front{
+    background:linear-gradient(to right bottom, orange, gray);
+    transform:rotateY(0deg);
+    border-radius:15px;
+}
+.back{
+    background:linear-gradient(to right bottom, black, blue);
+    transform: rotateY(180deg);
+    border-radius:15px;
+    position: absolute;
+    top:0%;
+}
+.card:hover .front{
+    transform: rotateY(180deg);
+}
+.card:hover .back{
+    transform: rotateY(0deg);
+}
+ 
